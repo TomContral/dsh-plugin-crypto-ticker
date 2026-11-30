@@ -1,6 +1,11 @@
 <div align="center">
   <img src="docs/icons/crypto-ticker.svg" width="96" height="96" alt="Crypto Ticker" />
   <h1>dsh-plugin-crypto-ticker</h1>
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT" /></a>
+    <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/DSH-%3E%3D0.2.0--rc.2-6366f1" alt="DSH >= 0.2.0-rc.2" /></a>
+    <a href="https://github.com/TomContral/dsh-plugin-crypto-ticker/stargazers"><img src="https://img.shields.io/github/stars/TomContral/dsh-plugin-crypto-ticker?style=flat&color=8b5cf6" alt="GitHub stars" /></a>
+  </p>
   <p>Real-time crypto prices in the DeepSeek Harness right sidebar — with carousel float windows.</p>
   <p>
     <a href="README.md"><strong>English</strong></a> ·
