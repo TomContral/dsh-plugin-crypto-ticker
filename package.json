@@ -1,0 +1,60 @@
+{
+  "name": "dsh-plugin-crypto-ticker",
+  "version": "0.1.0",
+  "description": "Real-time crypto ticker for the DSH right sidebar: Binance WebSocket with OKX / CoinGecko REST fallback, plus multi-select carousel float windows.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "crypto",
+    "ticker",
+    "binance",
+    "websocket",
+    "sidebar",
+    "float-window"
+  ],
+  "author": "TomContral",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TomContral/dsh-plugin-crypto-ticker.git"
+  },
+  "homepage": "https://github.com/TomContral/dsh-plugin-crypto-ticker#readme",
+  "bugs": {
+    "url": "https://github.com/TomContral/dsh-plugin-crypto-ticker/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
+  }
+}

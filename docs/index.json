@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Crypto Ticker",
+    "zh": "实时行情"
+  },
+  "description": {
+    "en": "Live crypto price plugins for DeepSeek Harness",
+    "zh": "DeepSeek Harness 实时币价插件"
+  },
+  "metadata": {
+    "categories": {
+      "finance": {
+        "title": {
+          "en": "Finance",
+          "zh": "金融行情"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-crypto-ticker",
+      "title": {
+        "en": "Crypto Ticker",
+        "zh": "实时行情"
+      },
+      "description": {
+        "en": "Real-time crypto prices in the right sidebar. Binance WebSocket with OKX / CoinGecko fallback, multi-select carousel float windows, opacity and switch-interval controls.",
+        "zh": "右侧栏实时币价：币安 WebSocket + OKX / CoinGecko 降级，多选轮播浮窗，透明度与切换间隔可调。"
+      },
+      "icon": "icons/crypto-ticker.svg",
+      "author": "TomContral",
+      "homepage": "https://github.com/TomContral/dsh-plugin-crypto-ticker#readme",
+      "repository": {
+        "url": "https://github.com/TomContral/dsh-plugin-crypto-ticker"
+      },
+      "metadata": {
+        "category": "finance"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796001563,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/TomContral/dsh-plugin-crypto-ticker",
+            "commit": "0000000000000000000000000000000000000000"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}

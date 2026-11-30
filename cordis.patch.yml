@@ -1,0 +1,5 @@
+# dsh-plugin-crypto-ticker bundle patch: one host row whose browser half
+# (dsh.client) registers the right-sidebar ticker tab.
+- insert:
+    - id: crypto-ticker
+      name: 'dsh-plugin-crypto-ticker'
